@@ -8,7 +8,7 @@ Pandas was then used to trim down the dataset by selecting only vessels that wer
 
 Each layer in fleet_range.GPKG represents a year's worth of detections.
 
-The attribute table of the 'fleet' layer contains the following information:
+The attribute table of each 'fleet' layer contains the following information:
 * index: leftover from pandas and can be discarded
 * date: a string in format YYYY-MM-DD
 * cell_ll_la: the southern edge of the grid cell the vessel was detected in, in 100ths of a degree - 101 is the grid cell with a southern edge at 1.01 degrees north
