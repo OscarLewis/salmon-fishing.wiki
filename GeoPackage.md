@@ -13,5 +13,6 @@ You can load .GPKG files into QGIS in a number of ways:
 
 * Via the data source manager (to use raster data, import using that option)
 
+
 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;![Connect via data source manager](https://i.imgur.com/o5REbEK.png)
 
