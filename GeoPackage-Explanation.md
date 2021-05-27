@@ -1,4 +1,4 @@
-All data in this repo is saved in the open source [GeoPackage](https://github.com/opengeospatial/geopackage) format. This format can store both vector and raster data, but only vector data is currently being used in this repo. A GeoPackage is a database in a container (like ESRI's geodatabase used in ArcMaps). It is an implementation of SQLite. Because of this a GeoPackage is able to hold multiple layers in one file, but in this repo each file only contains a single layer.
+All data in this repo is saved in the open source [GeoPackage](https://github.com/opengeospatial/geopackage) format. This format can store both vector and raster data, but only vector data is currently being used in this repo. A GeoPackage is a database in a container (like ESRI's geodatabase used in ArcMap's). It is an implementation of SQLite. Because of this a GeoPackage is able to hold multiple layers in one file, but in this repo each file only contains a single layer.
 
 You can load .GPKG files into QGIS in a number of ways: 
 
