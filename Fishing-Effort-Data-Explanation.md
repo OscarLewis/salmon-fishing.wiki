@@ -6,6 +6,8 @@ Data for this project was downloaded in the format: **Fishing effort by flag sta
 
 Pandas was then used to trim down the dataset by selecting only vessels that were identified as fishing boats and had spent more than 0 hours fishing. Only boats that fished within the greater Puget Sound area were included. This dataset represents a large amount of vessel activity that took place between 2016 and 2021.
 
+Each layer in fleet_range.GPKG represents a year's worth of detections.
+
 The attribute table of the 'fleet' layer contains the following information:
 * index: leftover from pandas and can be discarded
 * date: a string in format YYYY-MM-DD
