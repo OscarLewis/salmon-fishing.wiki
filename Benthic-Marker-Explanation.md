@@ -6,7 +6,7 @@ This chart breaks down the final B-IBI score.
 
 ![B-IBI Score Chart](https://raw.githubusercontent.com/OscarLewis/salmon-fishing/main/Benthic/b-ibi_chart.png)
 
-The 'benthicPandas.gpkg' file only contains a single layer of sites that the Partnership monitors. This vector point layer contains the following attributes:
+The benthicPandas.GPKG file only contains a single layer of sites that the Partnership monitors. This vector point layer contains the following attributes:
 * index: this is leftover from pandas and can be disregarded. 
 * Site ID: an ID used by the Partnership for identification of sample sites.
 * WRIA: Washington is divided into 62 Water Resource Inventory Areas (WRIAs) based on natural watersheds. This denotes which WRIA the site belongs too.
