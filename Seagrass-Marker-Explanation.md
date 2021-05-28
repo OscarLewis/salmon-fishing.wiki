@@ -6,29 +6,41 @@ This chart explains the seagrass data obtained from the 'results' table
 
 The 'SeagrassSites.gpkg' file only has a single layer of Seagrass observations from WA-DRN. This layer contains the following attributes:
 
-- site_code: A sample site identifier used internally
-- samp_status_disp: The status of the sample, pretty much all data will be of type 'sampled'
-- veg_class: The seagrass species present at the site, summarized from all available site
-  visits.
-  _ Domain:
-  _ no_data = the site has not been sampled
-  _ no_grass = no seagrass was observed at the site
-  _ Zm = Eelgrass
-  _ Phyllo = Surfgrass
-  _ Zj = Z. japonica
-  _ Zm_Zj = Eelgrass and Z. japonica mix
-  _ Zm_Phyllo = Eelgrass and Surfgrass mix
+- site_code: A sample site identifier used internally.
+- samp_status_disp: The status of the sample, pretty much all data will be of type 'sampled'.
+- veg_class: The seagrass species present at the site, summarized from all available site visits.
+  - Domain:
+    - no_data = the site has not been sampled.
+    - no_grass = no seagrass was observed at the site.
+    - Zm = Eelgrass.
+    - Phyllo = Surfgrass.
+    - Zj = Z. japonica.
+    - Zm_Zj = Eelgrass and Z. japonica mix.
+    - Zm_Phyllo = Eelgrass and Surfgrass mix.
 - long_term_trend: Classification of the site with respect to the long-term trend in native seagrass over time.
   - Domain:
-    - increase = native seagrass abundance has increased
-    - decline = native seagrass abundance has declined
-    - no_trend = no evidence of trend in native seagrass abundance
-    - no_data = the site has not been sampled
-    - limited_data = the site has been sampled but there is insufficient data to
-    - make a trend assessment.
-    - no_grass = no seagrass was observed at the site
-    - trace = native seagrass observed but only at trace quantities that were
-    - insufficient to make a trend assessment.
-    - obstructed = the site was visited but not sampled due to obstruction. Trend
-    - was not assessed.
-    - not classified (nonDNR data) = only data from
+    - increase = native seagrass abundance has increased.
+    - decline = native seagrass abundance has declined.
+    - no_trend = no evidence of trend in native seagrass abundance.
+    - no_data = the site has not been sampled.
+    - limited_data = the site has been sampled but there is insufficient data to make a trend assessment
+    - no_grass = no seagrass was observed at the site.
+    - trace = native seagrass observed but only at trace quantities that were insufficient to make a trend assessment.
+    - obstructed = the site was visited but not sampled due to obstruction. Trend was not assessed.
+    - not classified (nonDNR data) = only data from external organization
+      available, not assessed for trend.
+- recent_6yr_trend: Classification of the site with respect to the recent (6 year) trend in native seagrass over time. Has the same domain as long_term_trend
+- veg_code: Code for vegetation type represented in the transect result. Only “nativesg” is used in this database
+- veg_frac: Estimated vegetated fraction
+- samp_area_ft2: Eelgrass (sample) polygon area in square feet
+- veg_area_ft2: Estimated vegetation area in square feet
+- veg_area_se_ft2: Estimated standard error of estimate of vegetation area in square feet
+- veg_mind_mean_ft: Estimate of mean minimum depth of vegetation in feet (MLLW)
+- veg_mind_deepest_ft: Deepest observed value for minimum depth of vegetation in feet (MLLW)
+- veg_mind_shallowest_ft: Shallowest observed value for minimum depth of vegetation in feet (MLLW)
+- veg_mind_se_ft: Estimated standard error of estimate of mean minimum depth in feet
+- veg_maxd_mean_ft: Estimate of mean maximum depth of vegetation in feet (MLLW)
+- veg_maxd_deepest_ft: e Deepest value for maximum depth of vegetation observed in feet (MLLW)
+- veg_maxd_shallowest_ft: Shallowest value for maximum depth of vegetation observed in feet (MLLW)
+- date_samp_start: The date at which surveying is initiated for a site sample
+- year: The year in wich surveying is initiated for a site
