@@ -4,7 +4,7 @@ This chart explains the seagrass data obtained from the 'results' table
 
 ![Seagrass Variable Dictionary](https://raw.githubusercontent.com/OscarLewis/salmon-fishing/main/Seagrass/results_table.png)
 
-The 'SeagrassSites.gpkg' file only has a single layer of Seagrass observations from WA-DRN. This layer contains the following attributes:
+The SeagrassSites.GPKG file only has a single layer of Seagrass observations from WA-DRN. This layer contains the following attributes:
 
 - site_code: A sample site identifier used internally.
 - samp_status_disp: The status of the sample, pretty much all data will be of type 'sampled'.
